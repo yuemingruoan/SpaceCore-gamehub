@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "package_id": "com.gamehub.stardew.spacecore",
+  "kind": "mod",
+  "version": "1.0.0",
+  "name": "SpaceCore (GameHub)",
+  "description": "Custom skills, extended gameplay events, and custom asset/serializer hooks for Stardew Valley on GameHub.ModRuntime.",
+  "authors": ["GameHub", "spacechase0 (original concept)"],
+  "game": {
+    "id": "steam:413150"
+  },
+  "environment": {
+    "game_os": ["windows"],
+    "arches": ["x64"]
+  },
+  "requires_interfaces": {
+    "gamehub.plugin": "^1.0.0"
+  },
+  "uses": {
+    "gamehub.plugin": [
+      {
+        "entry": "plugin/SpaceCore.ghmod.dll",
+        "dir": "plugin",
+        "kind": "managed",
+        "config_file": "config.json"
+      }
+    ]
+  }
+}

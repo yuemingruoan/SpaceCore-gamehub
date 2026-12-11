@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "name": "SpaceCore (GameHub)",
   "description": "Custom skills, extended gameplay events, and custom asset/serializer hooks for Stardew Valley on GameHub.ModRuntime.",
-  "authors": ["GameHub", "spacechase0 (original concept)"],
+  "authors": ["时雨"],
   "game": {
     "id": "steam:413150"
   },

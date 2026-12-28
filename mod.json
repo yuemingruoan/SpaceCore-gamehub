@@ -2,7 +2,7 @@
   "schema_version": 1,
   "package_id": "com.gamehub.stardew.spacecore",
   "kind": "mod",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "SpaceCore (GameHub)",
   "description": "Custom skills, extended gameplay events, and custom asset/serializer hooks for Stardew Valley on GameHub.ModRuntime.",
   "authors": ["spacechase0", "时雨"],
@@ -14,7 +14,8 @@
     "arches": ["x64"]
   },
   "requires_interfaces": {
-    "gamehub.plugin": "^1.0.0"
+    "gamehub.plugin": "^1.0.0",
+    "gamehub.assets": "^1.0.0"
   },
   "uses": {
     "gamehub.plugin": [
@@ -23,6 +24,12 @@
         "dir": "plugin",
         "kind": "managed",
         "config_file": "config.json"
+      }
+    ],
+    "gamehub.assets": [
+      {
+        "dir": "i18n",
+        "mount": "i18n"
       }
     ]
   }

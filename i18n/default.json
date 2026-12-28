@@ -1,0 +1,9 @@
+{
+  "skills.header": "Custom Skills",
+  "skills.level": "{0}: Lv.{1}",
+  "gmcm.section": "SpaceCore Settings",
+  "gmcm.show_skills_panel.name": "Show Custom Skills Panel",
+  "gmcm.show_skills_panel.tooltip": "Display registered SpaceCore custom skills next to the Skills page.",
+  "gmcm.verbose_logging.name": "Verbose SpaceEvents Logging",
+  "gmcm.verbose_logging.tooltip": "Log SpaceEvents (actions, gifts, eaten items) to gamehub_stardew_loader.log."
+}

@@ -1,0 +1,9 @@
+{
+  "skills.header": "自定义技能",
+  "skills.level": "{0}：{1} 级",
+  "gmcm.section": "SpaceCore 核心设置",
+  "gmcm.show_skills_panel.name": "显示自定义技能面板",
+  "gmcm.show_skills_panel.tooltip": "在技能界面旁显示已注册的 SpaceCore 自定义技能。",
+  "gmcm.verbose_logging.name": "详细 SpaceEvents 日志",
+  "gmcm.verbose_logging.tooltip": "将 SpaceEvents（动作、送礼、进食）记录写入 gamehub_stardew_loader.log。"
+}

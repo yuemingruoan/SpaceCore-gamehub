@@ -48,6 +48,7 @@ public sealed class SpaceCoreMod : IGameHubMod
     {
         _instance = this;
         _host = host;
+        ModI18n.Initialize(host.ModDirectory);
         _config = host.Config.Read<SpaceCoreConfig>();
         _skills = new CustomSkillsManager(host);
         _api = new SpaceCoreApiImpl(this);
@@ -280,19 +281,19 @@ public sealed class SpaceCoreMod : IGameHubMod
             reset: () => _config = new SpaceCoreConfig(),
             save: () => _host.Config.Write(_config));
 
-        gmcm.AddSectionTitle(_host.ModId, () => "SpaceCore Settings");
+        gmcm.AddSectionTitle(_host.ModId, () => ModI18n.Get("gmcm.section", "SpaceCore Settings"));
         gmcm.AddBoolOption(
             _host.ModId,
             getValue: () => _config.ShowCustomSkillsPanel,
             setValue: v => _config.ShowCustomSkillsPanel = v,
-            name: () => "Show Custom Skills Panel",
-            tooltip: () => "Display registered SpaceCore custom skills next to the Skills page.");
+            name: () => ModI18n.Get("gmcm.show_skills_panel.name", "Show Custom Skills Panel"),
+            tooltip: () => ModI18n.Get("gmcm.show_skills_panel.tooltip", "Display registered SpaceCore custom skills next to the Skills page."));
         gmcm.AddBoolOption(
             _host.ModId,
             getValue: () => _config.VerboseEventLogging,
             setValue: v => _config.VerboseEventLogging = v,
-            name: () => "Verbose SpaceEvents Logging",
-            tooltip: () => "Log SpaceEvents (actions, gifts, eaten items) to gamehub_stardew_loader.log.");
+            name: () => ModI18n.Get("gmcm.verbose_logging.name", "Verbose SpaceEvents Logging"),
+            tooltip: () => ModI18n.Get("gmcm.verbose_logging.tooltip", "Log SpaceEvents (actions, gifts, eaten items) to gamehub_stardew_loader.log."));
     }
 
     private sealed class SpaceCoreApiImpl : ISpaceCoreApi

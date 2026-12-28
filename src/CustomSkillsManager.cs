@@ -131,14 +131,14 @@ internal sealed class CustomSkillsManager
             b, Game1.menuTexture, new Rectangle(0, 256, 60, 60),
             x, y, panelW, panelH, Color.White, 0.8f, drawShadow: true);
 
-        Utility.drawTextWithShadow(b, "Custom Skills", Game1.smallFont, new Vector2(x + 18, y + 12), Color.DarkRed);
+        Utility.drawTextWithShadow(b, ModI18n.Get("skills.header", "Custom Skills"), Game1.smallFont, new Vector2(x + 18, y + 12), Color.DarkRed);
 
         int idx = 0;
         foreach (var def in _skills.Values.OrderBy(s => s.DisplayName, StringComparer.OrdinalIgnoreCase))
         {
             int lvl = GetLevel(Game1.player, def.Id);
             int ry = y + 40 + idx * rowH;
-            string line = $"{def.DisplayName}: Lv.{lvl}";
+            string line = ModI18n.Format("skills.level", "{0}: Lv.{1}", def.DisplayName, lvl);
             Utility.drawTextWithShadow(b, line, Game1.smallFont, new Vector2(x + 18, ry), Game1.textColor);
             idx++;
         }
